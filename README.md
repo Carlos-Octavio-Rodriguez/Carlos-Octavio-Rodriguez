@@ -1,16 +1,22 @@
-<h1 align="center">Hi 👋, I'm Carlos Covarrubias</h1>
+# Hi 👋, I'm Carlos Covarrubias
+
+<h1 align="center">Computer Science Engineer | Full-Stack Developer</h1>
+
 <p align="center">
-  I'm a <strong>Computer Science Engineer</strong> focused on building, scaling, and optimizing <strong>full-stack applications</strong>. I thrive in collaborative team environments and enjoy exploring both modern frameworks and proven architectures to deliver better software.
+  I'm a <strong>Computer Science Engineer</strong> focused on building, scaling, and optimizing <strong>full-stack applications</strong>. I enjoy developing robust backend systems, intuitive user interfaces, and maintainable software architectures. I thrive in collaborative environments and continuously explore modern technologies to build better software.
 </p>
 
-- 🔭 I’m currently working on **self-created projects**
-- 🌱 I’m currently learning **Django, Laravel**
-- 👯 I’m looking to collaborate on **full-stack and focused web apps**
-- 💬 Ask me about **React, Angular, Spring**
+- 🔭 I'm currently working on **self-created projects**
+- 🌱 I'm currently learning **Django and Laravel**
+- 👯 I'm looking to collaborate on **full-stack and web application projects**
+- 💬 Ask me about **React, Angular, Java, and Spring Boot**
 - 📫 How to reach me: **carlos.octavio.r1997@gmail.com**
 - ⚡ Fun fact: **Passionate gamer since I was a kid**
 
-<h3 align="left">Connect with me:</h3>
+---
+
+### Connect with me:
+
 <p align="left">
   <a href="https://www.linkedin.com/in/carlos-octavio-covarrubias-rodríguez-a52233209" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Carlos Covarrubias LinkedIn" height="30" width="40" />
@@ -23,13 +29,12 @@
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Nombre del Proyecto 1]** | Breve descripción de lo que hace la aplicación y el problema que resuelve. | React, Spring Boot, PostgreSQL | [Live Demo](https://tu-demo.com) • [Code](https://github.com/carlos-octavio-rodriguez/repo-1) |
-| **[Nombre del Proyecto 2]** | Breve descripción de tu proyecto o arquitectura implementada. | Angular, NestJS, Docker | [Live Demo](https://tu-demo.com) • [Code](https://github.com/carlos-octavio-rodriguez/repo-2) |
-| **[Nombre del Proyecto 3]** | Proyecto en desarrollo o aplicación web enfocada. | Django / Laravel, MySQL | [Code](https://github.com/carlos-octavio-rodriguez/repo-3) |
+| **Purchase Order Management System** | Full-stack application for managing purchase orders, featuring JWT authentication, role-based access control, advanced filtering, and pagination. Built with Hexagonal Architecture and a responsive user interface. | React, TypeScript, Java 21, Spring Boot, Spring Security, JWT, PostgreSQL, Flyway, Docker | [Live Demo](https://fullstack-vendors.vercel.app/login) • [Code](https://github.com/Carlos-Octavio-Rodriguez/fullstack-vendors) |
 
 ---
 
-<h3 align="left">Languages and Tools:</h3>
+### 🛠️ Languages and Tools
+
 <p align="left">
   <a href="https://angular.io" target="_blank" rel="noreferrer"><img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/></a>
   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a>
@@ -68,5 +73,5 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=carlos-octavio-rodriguez&show_icons=true&locale=en&layout=compact" alt="carlos-octavio-rodriguez" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=carlos-octavio-rodriguez&show_icons=true&locale=en&layout=compact" alt="Carlos Covarrubias GitHub Top Languages" />
 </p>
